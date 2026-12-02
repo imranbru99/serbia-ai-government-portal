@@ -1,0 +1,419 @@
+{
+  "name": "Serbia",
+  "slug": "serbia",
+  "iso2": "RS",
+  "accent": "#C6363C",
+  "capital": "Belgrade",
+  "officialName": "Republic of Serbia",
+  "tagline": "Belgrade desks while the Assembly president acts as head of state",
+  "population": "About 6.6 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Serbian"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Names acting President Aleksandar Čupić and Prime Minister Đuro Macut",
+    "Uses the health-insurance fund and the Tax Administration by their real names",
+    "Routes by district and municipality, from Belgrade and Novi Sad to Niš and Kragujevac"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "interior",
+    "labour",
+    "agriculture"
+  ],
+  "nationalFocus": "eUprava requests into the Macut government, routed by district and municipality.",
+  "geo": {
+    "levels": [
+      "District",
+      "Municipality",
+      "Settlement"
+    ],
+    "regions": [
+      {
+        "name": "Belgrade",
+        "districts": [
+          {
+            "name": "Stari Grad",
+            "areas": [
+              "Dorćol",
+              "Kosancicev Venac"
+            ]
+          },
+          {
+            "name": "Novi Beograd",
+            "areas": [
+              "Blok 21",
+              "Fontana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Bačka",
+        "districts": [
+          {
+            "name": "Novi Sad",
+            "areas": [
+              "Stari Grad",
+              "Liman"
+            ]
+          },
+          {
+            "name": "Bečej",
+            "areas": [
+              "Bečej",
+              "Bačko Petrovo Selo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nišava",
+        "districts": [
+          {
+            "name": "Niš",
+            "areas": [
+              "Medijana",
+              "Palilula"
+            ]
+          },
+          {
+            "name": "Aleksinac",
+            "areas": [
+              "Aleksinac",
+              "Ražanj"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Šumadija",
+        "districts": [
+          {
+            "name": "Kragujevac",
+            "areas": [
+              "Stari Grad",
+              "Aerodrom"
+            ]
+          },
+          {
+            "name": "Aranđelovac",
+            "areas": [
+              "Aranđelovac",
+              "Bukovik"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The Government is accountable to the National Assembly. The President is head of state, and the Assembly president acts when that office is vacant.",
+  "executive": "Aleksandar Čupić, president of the National Assembly since 19 November 2026, is acting President of Serbia. Đuro Macut is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Serbia citizen desk for Prime Minister Đuro Macut's Government, including the Republic Health Insurance Fund, the Tax Administration, and the Ministry of Interior.",
+  "sources": [
+    "https://www.srbija.gov.rs/",
+    "https://en.wikipedia.org/wiki/Aleksandar_%C4%8Cupi%C4%87"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry steers the Republic Health Insurance Fund and the public hospitals residents use.",
+      "services": [
+        {
+          "name": "Health-insurance check",
+          "description": "Check whether a person is insured with the Republic Health Insurance Fund."
+        },
+        {
+          "name": "Chosen-doctor change",
+          "description": "Ask to change the chosen doctor after a move."
+        },
+        {
+          "name": "Hospital referral status",
+          "description": "Ask a hospital whether a chosen-doctor referral has arrived."
+        }
+      ],
+      "commonIssues": [
+        "Insurance missing because the employer report is late",
+        "Change refused because the address record is old",
+        "Referral missing the doctor's reference"
+      ],
+      "documentTips": [
+        "The unique citizen number is required.",
+        "Update the address first."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check health-insurance status",
+          "steps": [
+            {
+              "title": "Quote the citizen number",
+              "body": "A name search is not how the fund opens the record."
+            },
+            {
+              "title": "Update the address",
+              "body": "The doctor list follows the registered municipality."
+            },
+            {
+              "title": "Quote the reference",
+              "body": "The hospital will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The education ministry for primary and secondary schools and the school records municipalities keep.",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "Enrol a child in a public school for the municipality of residence."
+        },
+        {
+          "name": "Diploma verification",
+          "description": "Ask the ministry side to verify a diploma."
+        },
+        {
+          "name": "Scholarship status",
+          "description": "Check a scholarship file already lodged."
+        }
+      ],
+      "commonIssues": [
+        "School says the settlement is outside the catchment",
+        "Diploma name differs from the identity card",
+        "Status request missing the file number"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's identity card are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol a child in a public school",
+          "steps": [
+            {
+              "title": "Prove the address",
+              "body": "A relative's letter is not the residence record."
+            },
+            {
+              "title": "Match the identity card",
+              "body": "A later name change needs the civil document."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The ministry will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Receipt",
+      "description": "The finance ministry steers the Tax Administration for the tax identification number and filings.",
+      "services": [
+        {
+          "name": "Tax-number request",
+          "description": "Ask the Tax Administration for a tax identification number."
+        },
+        {
+          "name": "Tax-clearance request",
+          "description": "Request a clearance a public body has asked for."
+        },
+        {
+          "name": "Payment copy",
+          "description": "Ask for a copy of a tax payment already made."
+        }
+      ],
+      "commonIssues": [
+        "Request refused because the citizen number does not match",
+        "Clearance older than the body's window",
+        "Copy requested without the reference"
+      ],
+      "documentTips": [
+        "The identity card and the name must agree.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a tax identification number",
+          "steps": [
+            {
+              "title": "Match the identity card",
+              "body": "A trading name is not the taxpayer."
+            },
+            {
+              "title": "Quote the tax number",
+              "body": "A company name can match more than one file."
+            },
+            {
+              "title": "Give the reference",
+              "body": "A month alone can match many payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The interior ministry for identity cards, residence and the police certificate of conduct.",
+      "services": [
+        {
+          "name": "Identity-card renewal",
+          "description": "Renew an identity card at the interior office for your municipality."
+        },
+        {
+          "name": "Residence change",
+          "description": "Register a new address so schools and the health fund see the right municipality."
+        },
+        {
+          "name": "Conduct certificate",
+          "description": "Request a certificate of conduct for a stated purpose."
+        }
+      ],
+      "commonIssues": [
+        "Photo rejected",
+        "Other offices still use the old settlement",
+        "Purpose does not match the letter that asked for it"
+      ],
+      "documentTips": [
+        "The office publishes the photo rules.",
+        "File the change before those requests."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew an identity card",
+          "steps": [
+            {
+              "title": "Book the municipal office",
+              "body": "Niš will not print a Novi Sad card."
+            },
+            {
+              "title": "File the address",
+              "body": "Other offices copy this register."
+            },
+            {
+              "title": "Match the purpose",
+              "body": "A certificate for one use is not reused for another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour, Employment, Veteran and Social Affairs",
+      "icon": "HandHeart",
+      "description": "The labour ministry for employment services, social assistance and pension-start questions that are not the health fund.",
+      "services": [
+        {
+          "name": "Social-assistance application",
+          "description": "Apply for social assistance through the social-work centre."
+        },
+        {
+          "name": "Employment registration",
+          "description": "Register as unemployed with the employment service."
+        },
+        {
+          "name": "Pension-start enquiry",
+          "description": "Ask when a pension file can be opened."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the household list",
+        "Registration still shows an old employer",
+        "File missing contribution months"
+      ],
+      "documentTips": [
+        "Every member needs an identity document.",
+        "Bring the last employment paper and the identity card."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social assistance",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The centre will not guess who lives at the address."
+            },
+            {
+              "title": "Name the last employer",
+              "body": "A verbal resignation is not the paper."
+            },
+            {
+              "title": "Bring the work papers",
+              "body": "The ministry cannot invent missing months."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Forestry and Water Management",
+      "icon": "Leaf",
+      "description": "The agriculture ministry for the farm register, forestry and water-management papers in the municipalities.",
+      "services": [
+        {
+          "name": "Farm-register listing",
+          "description": "List a holding on the farm register."
+        },
+        {
+          "name": "Forestry-use paper",
+          "description": "Ask whether a household wood-use paper is required."
+        },
+        {
+          "name": "Support-list check",
+          "description": "Ask whether a registered holding is on the current support list."
+        }
+      ],
+      "commonIssues": [
+        "Holding described only by a village nickname",
+        "Request missing the cadastral hint",
+        "Name missing after a municipality move"
+      ],
+      "documentTips": [
+        "Name the municipality and the settlement.",
+        "Describe the settlement and the plot as the cadastre names it."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a holding on the farm register",
+          "steps": [
+            {
+              "title": "Name the settlement",
+              "body": "The register files by municipality."
+            },
+            {
+              "title": "Use the cadastre name",
+              "body": "A hillside nickname is not a plot."
+            },
+            {
+              "title": "Quote the farm number",
+              "body": "A new list is not opened under a different spelling."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
